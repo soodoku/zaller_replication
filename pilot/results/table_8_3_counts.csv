@@ -1,0 +1,9 @@
+party,awareness_group,n,mean_negative_references,implied_total_if_unweighted,min_distinct_people_from_table_alone,max_distinct_people_from_table_alone
+Republicans,1,20,0.25,5,1,5
+Republicans,2,18,0.33,6,1,6
+Republicans,3,20,0.30,6,1,6
+Republicans,4,26,0.23,6,1,6
+Democrats,1,27,0.07,2,1,2
+Democrats,2,32,0.28,9,1,9
+Democrats,3,32,0.41,13,1,13
+Democrats,4,26,0.46,12,1,12

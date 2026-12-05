@@ -1,0 +1,13 @@
+awareness_group,direction,printed_summary,mean_of_printed_issues,exceeds_rounding_tolerance
+1,consistent,2.34,2.3467,False
+1,inconsistent,2.37,2.3733,False
+2,consistent,3.36,3.3633,False
+2,inconsistent,2.86,2.8633,False
+3,consistent,3.33,3.4500,True
+3,inconsistent,3.35,3.3467,False
+4,consistent,3.74,4.1167,True
+4,inconsistent,2.92,2.9200,False
+5,consistent,4.72,4.7200,False
+5,inconsistent,2.94,2.9433,False
+6,consistent,4.96,4.9600,False
+6,inconsistent,2.08,2.0800,False

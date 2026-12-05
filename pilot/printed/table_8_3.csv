@@ -1,0 +1,9 @@
+party,awareness_group,n,mean_negative_references
+Republicans,1,20,0.25
+Republicans,2,18,0.33
+Republicans,3,20,0.30
+Republicans,4,26,0.23
+Democrats,1,27,0.07
+Democrats,2,32,0.28
+Democrats,3,32,0.41
+Democrats,4,26,0.46
