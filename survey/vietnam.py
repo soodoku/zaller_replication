@@ -18,6 +18,12 @@ PUBLIC_AFFAIRS = {
     4: "most_of_the_time",
     9: "dont_know",
 }
+PARTY = {
+    0: "unclassified",
+    1: "democratic_including_leaners",
+    2: "independent_nonleaning",
+    3: "republican_including_leaners",
+}
 RESPONSE_CODES = (0, 1, 2, 3, 9)
 # Independent marginals from the four original study codebooks.
 PUBLISHED_CHOICES = {
@@ -62,7 +68,7 @@ def main():
     output_dir = Path(__file__).resolve().parent
     parser.add_argument("--out", type=Path, default=output_dir)
     args = parser.parse_args()
-    columns = ["VCF0004", "VCF0006", "VCF0106", "VCF0313", "VCF0827"]
+    columns = ["VCF0004", "VCF0006", "VCF0106", "VCF0303", "VCF0313", "VCF0827"]
     data = pd.read_stata(
         args.data,
         columns=columns,
@@ -76,6 +82,7 @@ def main():
 
     totals = []
     interest = []
+    parties = []
     for year, survey in data.groupby("VCF0004"):
         full = summarize(survey)
         names = ("withdraw", "stay_end_fighting", "escalate")
@@ -87,6 +94,8 @@ def main():
         ):
             prefix = {"year": year, "sample": sample}
             totals.append({**prefix, **summarize(group)})
+            for code, subset in group.groupby("VCF0303", dropna=False):
+                parties.append({**prefix, "party_id": PARTY[code], **summarize(subset)})
             if year == 1970:
                 continue
             for code, subset in group.groupby("VCF0313", dropna=False):
@@ -102,6 +111,7 @@ def main():
     for filename, rows in (
         ("vietnam.csv", totals),
         ("by_interest.csv", interest),
+        ("by_party.csv", parties),
     ):
         table = pd.DataFrame(rows)
         table.to_csv(args.out / filename, index=False, float_format="%.3f")

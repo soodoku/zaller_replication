@@ -1,9 +1,0 @@
-"item","outcome","n","min_count","max_count"
-"Government services","same",570,317,326
-"Government services","cross",570,76,85
-"Government services","middle",570,76,85
-"Government services","nonanswer",570,84,94
-"US relations with Russia","same",604,342,355
-"US relations with Russia","cross",604,101,114
-"US relations with Russia","middle",604,93,106
-"US relations with Russia","nonanswer",604,51,64

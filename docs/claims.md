@@ -4,6 +4,8 @@ Start with claims for which the observations can answer the question directly. H
 
 The rows below are research targets. A link to a survey identifies a source. A successful reproduction requires matching the original sample and outcome as well as the printed estimate.
 
+For chapters 2, 4, and 5, **stddev owns the analyses of response stability**, including how often people cross sides and what predicts a change. The entries below identify where those questions arise in the book. [Response-stability studies, code, and results](https://github.com/soodoku/stddev/blob/main/docs/response_stability.md)
+
 ## Survey evidence to reproduce first
 
 | Chapter and original comparison | What to recover | What to test next |
