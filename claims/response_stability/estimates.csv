@@ -1,0 +1,45 @@
+"study","item","outcome","n","lower_count","upper_count","pct","lo95","hi95"
+"1980 ANES","US relations with Russia","same",504,279,282,55.8,50.9,60.34
+"1980 ANES","US relations with Russia","cross",504,90,94,18.3,14.61,22.33
+"1980 ANES","US relations with Russia","middle",504,76,79,15.4,12.07,19.15
+"1980 ANES","US relations with Russia","nonanswer",504,51,54,10.5,7.63,13.75
+"1980 ANES","Government services","same",570,316,320,55.8,51.25,60.26
+"1980 ANES","Government services","cross",570,78,81,13.9,10.97,17.35
+"1980 ANES","Government services","middle",570,84,87,15.1,11.93,18.48
+"1980 ANES","Government services","nonanswer",570,86,90,15.5,12.25,19.05
+"2008-09 ANES","Affirmative action in employment","same",1752,1399,1399,79.85,77.9,81.71
+"2008-09 ANES","Affirmative action in employment","cross",1752,87,87,4.97,4,6.09
+"2008-09 ANES","Affirmative action in employment","middle",1752,266,266,15.18,13.53,16.95
+"2008-09 ANES","Affirmative action in employment","nonanswer",1752,0,0,0,0,0.21
+"2008-09 ANES","Ban handguns in the home","same",1932,1532,1532,79.3,77.42,81.08
+"2008-09 ANES","Ban handguns in the home","cross",1932,185,185,9.58,8.3,10.98
+"2008-09 ANES","Ban handguns in the home","middle",1932,215,215,11.13,9.76,12.62
+"2008-09 ANES","Ban handguns in the home","nonanswer",1932,0,0,0,0,0.19
+"2008-09 ANES","Government services","same",1483,1050,1050,70.8,68.42,73.11
+"2008-09 ANES","Government services","cross",1483,69,69,4.65,3.64,5.85
+"2008-09 ANES","Government services","middle",1483,363,363,24.48,22.31,26.75
+"2008-09 ANES","Government services","nonanswer",1483,1,1,0.07,0,0.38
+"2008-09 ANES","Permit to carry a concealed handgun","same",1997,1497,1497,74.96,73,76.85
+"2008-09 ANES","Permit to carry a concealed handgun","cross",1997,276,276,13.82,12.34,15.41
+"2008-09 ANES","Permit to carry a concealed handgun","middle",1997,224,224,11.22,9.87,12.68
+"2008-09 ANES","Permit to carry a concealed handgun","nonanswer",1997,0,0,0,0,0.18
+"2008-09 ANES","Private investment of Social Security funds","same",1766,1322,1322,74.86,72.77,76.87
+"2008-09 ANES","Private investment of Social Security funds","cross",1766,147,147,8.32,7.08,9.71
+"2008-09 ANES","Private investment of Social Security funds","middle",1766,297,297,16.82,15.1,18.65
+"2008-09 ANES","Private investment of Social Security funds","nonanswer",1766,0,0,0,0,0.21
+"2008-09 ANES","Raise the income cap for Social Security tax","same",2002,1542,1542,77.02,75.12,78.85
+"2008-09 ANES","Raise the income cap for Social Security tax","cross",2002,269,269,13.44,11.97,15.01
+"2008-09 ANES","Raise the income cap for Social Security tax","middle",2002,191,191,9.54,8.29,10.91
+"2008-09 ANES","Raise the income cap for Social Security tax","nonanswer",2002,0,0,0,0,0.18
+"2008-09 ANES","Raise the Social Security retirement age","same",1943,1452,1452,74.73,72.74,76.65
+"2008-09 ANES","Raise the Social Security retirement age","cross",1943,267,267,13.74,12.24,15.35
+"2008-09 ANES","Raise the Social Security retirement age","middle",1943,224,224,11.53,10.14,13.03
+"2008-09 ANES","Raise the Social Security retirement age","nonanswer",1943,0,0,0,0,0.19
+"2008-09 ANES","Raise the Social Security tax rate","same",1836,1114,1114,60.68,58.4,62.92
+"2008-09 ANES","Raise the Social Security tax rate","cross",1836,418,418,22.77,20.87,24.75
+"2008-09 ANES","Raise the Social Security tax rate","middle",1836,304,304,16.56,14.88,18.34
+"2008-09 ANES","Raise the Social Security tax rate","nonanswer",1836,0,0,0,0,0.2
+"2008-09 ANES","Same-sex marriage","same",1951,1717,1717,88.01,86.48,89.42
+"2008-09 ANES","Same-sex marriage","cross",1951,28,28,1.44,0.96,2.07
+"2008-09 ANES","Same-sex marriage","middle",1951,206,206,10.56,9.23,12.01
+"2008-09 ANES","Same-sex marriage","nonanswer",1951,0,0,0,0,0.19
