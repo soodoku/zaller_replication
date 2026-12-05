@@ -1,0 +1,13 @@
+"outcome","prior_position","assigned_result","n","mean","sd"
+"rating","Oppose ban","Higher crime with ban",278,5.01798561151079,2.37230567059519
+"rating","Favor ban","Higher crime with ban",146,5.02739726027397,2.43238269867635
+"rating","Oppose ban","Lower crime with ban",252,5.11111111111111,2.42323488056975
+"rating","Favor ban","Lower crime with ban",148,5.19932432432432,2.24649376456607
+"conv","Oppose ban","Higher crime with ban",278,4.60071942446043,2.63596333996841
+"conv","Favor ban","Higher crime with ban",146,4.91095890410959,2.62854681991902
+"conv","Oppose ban","Lower crime with ban",252,4.83333333333333,2.73606574791112
+"conv","Favor ban","Lower crime with ban",148,4.87162162162162,2.51872013013576
+"well","Oppose ban","Higher crime with ban",278,5.43525179856115,2.5887388259405
+"well","Favor ban","Higher crime with ban",146,5.14383561643836,2.51612654149025
+"well","Oppose ban","Lower crime with ban",252,5.38888888888889,2.58241747891659
+"well","Favor ban","Lower crime with ban",148,5.52702702702703,2.30776844222683
