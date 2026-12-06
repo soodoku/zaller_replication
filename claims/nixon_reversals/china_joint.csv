@@ -1,0 +1,17 @@
+"un_membership","us_recognition","Freq"
+"yes","yes",769
+"no","yes",82
+"dk","yes",81
+"missing","yes",3
+"yes","no",14
+"no","no",137
+"dk","no",16
+"missing","no",0
+"yes","dk",36
+"no","dk",24
+"dk","dk",157
+"missing","dk",0
+"yes","missing",2
+"no","missing",2
+"dk","missing",2
+"missing","missing",8
