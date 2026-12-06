@@ -1,0 +1,15 @@
+"rule","score","n","mean_net","sd_net","positive","tied","negative"
+"Explicit counts plus knows nothing",0,63,0.317460317460318,1.0445773466227,20,36,7
+"Explicit counts plus knows nothing",1,63,0.26984126984127,0.970639117787351,21,34,8
+"Explicit counts plus knows nothing",2,72,0.875,1.45289899613075,38,27,7
+"Explicit counts plus knows nothing",3,53,0.509433962264151,1.82527807691189,19,28,6
+"Explicit counts plus knows nothing",4,61,0.180327868852459,1.43187751712348,23,22,16
+"Explicit counts plus knows nothing",5,58,0.5,1.53611494452955,23,25,10
+"Explicit counts plus knows nothing",6,40,-0.325,1.43915039038797,8,18,14
+"Explicit counts only",0,28,0.214285714285714,1.10074529825942,8,16,4
+"Explicit counts only",1,33,0.393939393939394,1.1709876691119,15,12,6
+"Explicit counts only",2,31,0.903225806451613,1.61977032753983,18,9,4
+"Explicit counts only",3,27,0.222222222222222,2.11829636434081,8,15,4
+"Explicit counts only",4,27,-0.148148148148148,1.72545877296677,10,6,11
+"Explicit counts only",5,37,0.378378378378378,1.68903903236511,14,15,8
+"Explicit counts only",6,25,-0.68,1.49220195237329,3,11,11
