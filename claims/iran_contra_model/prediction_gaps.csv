@@ -1,0 +1,9 @@
+sample,change_approval,parameter_bound,subgroup,evaluation,n,supporters,supporters86,gained_support,lost_support,predicted_support_with_awareness,predicted_support_without_awareness,mean_absolute_gap_pp,p90_absolute_gap_pp,max_absolute_gap_pp,brier_with_awareness,brier_without_awareness
+stated_position,disapprove86,12,all,in_sample,258,102,58,59,15,0.388612,0.387996,0.605817,1.031613,7.713750,0.198046,0.198267
+stated_position,disapprove86,12,most_aware_doves,in_sample,21,4,1,3,0,0.166307,0.178251,1.839245,6.738908,7.713750,0.103609,0.106274
+stated_position,disapprove86,24,all,in_sample,258,102,58,59,15,0.389815,0.388291,0.966199,1.579793,18.546291,0.196993,0.197715
+stated_position,disapprove86,24,most_aware_doves,in_sample,21,4,1,3,0,0.161891,0.179688,3.179281,12.131307,18.546291,0.100327,0.107865
+stated_position,disapprove87,12,all,in_sample,251,98,54,58,14,0.389554,0.389214,3.943002,6.956277,16.484784,0.195293,0.196425
+stated_position,disapprove87,12,most_aware_doves,in_sample,21,4,1,3,0,0.119342,0.165059,4.571639,11.518056,13.090478,0.116218,0.110772
+including_no_thought,disapprove86,12,all,in_sample,331,112,70,69,27,0.332621,0.332121,0.523521,0.911869,9.387515,0.190135,0.190308
+including_no_thought,disapprove86,12,most_aware_doves,in_sample,21,4,1,3,0,0.156631,0.169332,2.030075,7.439570,9.387515,0.106014,0.109374

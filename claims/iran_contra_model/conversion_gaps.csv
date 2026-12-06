@@ -1,0 +1,9 @@
+sample,change_approval,parameter_bound,subgroup,n,mean_change_with_awareness,mean_change_without_awareness,mean_absolute_change_gap_pp
+stated_position,disapprove86,12,all,258,0.222687,0.221233,0.756048
+stated_position,disapprove86,12,most_aware_doves,21,0.119491,0.131142,1.942843
+stated_position,disapprove86,24,all,258,0.224565,0.221243,1.234994
+stated_position,disapprove86,24,most_aware_doves,21,0.115382,0.132520,3.368737
+stated_position,disapprove87,12,all,251,0.239427,0.231898,5.665511
+stated_position,disapprove87,12,most_aware_doves,21,0.066485,0.118367,5.188127
+including_no_thought,disapprove86,12,all,331,0.153795,0.152531,0.661897
+including_no_thought,disapprove86,12,most_aware_doves,21,0.108428,0.120741,2.148513
