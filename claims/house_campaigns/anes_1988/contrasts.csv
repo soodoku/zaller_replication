@@ -1,0 +1,17 @@
+respondents,outcome,sample,top_minus_previous,lower,upper
+reported_house_voters,production,all,-0.5321,-1.5787,0.5144
+reported_house_voters,production,lower,-0.5362,-1.8144,0.7419
+reported_house_voters,production,higher,-1.5400,-3.8760,0.7960
+reported_house_voters,production,higher_minus_lower,-1.0038,-3.7318,1.7243
+reported_house_voters,explicit,all,-0.4458,-1.9838,1.0923
+reported_house_voters,explicit,lower,-0.0988,-2.1811,1.9835
+reported_house_voters,explicit,higher,-1.3333,-4.8764,2.2098
+reported_house_voters,explicit,higher_minus_lower,-1.2345,-5.4390,2.9700
+all_opposition_partisans,production,all,-0.5011,-1.3434,0.3413
+all_opposition_partisans,production,lower,-0.5030,-1.4884,0.4823
+all_opposition_partisans,production,higher,-1.3730,-3.3905,0.6444
+all_opposition_partisans,production,higher_minus_lower,-0.8700,-3.1487,1.4087
+all_opposition_partisans,explicit,all,-0.4471,-1.9184,1.0243
+all_opposition_partisans,explicit,lower,-0.1667,-2.1587,1.8253
+all_opposition_partisans,explicit,higher,-1.3922,-4.7874,2.0031
+all_opposition_partisans,explicit,higher_minus_lower,-1.2255,-5.2526,2.8016
