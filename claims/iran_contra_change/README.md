@@ -40,3 +40,14 @@ Rscript claims/iran_contra_change/analyze.R /tmp/pilot_87.rda
 ```
 
 The respondent ID is `V860004`. Involvement is `V860428` in 1986 and `V872246` in May. June completion is `V875008 = 6`. Aid change is `V872267`, with 5 for “decreased” and 7 for a volunteered cutoff. The yes/no item is `V872277` on Form A in May and `V875312` on Form B in June. The six identifications are `V860343–V860348`, with 1 for a correct answer. Defense spending is `V860405`, from 1 (greatly decrease) to 7 (greatly increase). [Official codebook](https://electionstudies.org/wp-content/uploads/2018/03/anes_pilot_1987_vardoc_codebook.txt)
+
+## Locating the two likely cases with broader measures
+
+A second check uses all eight military-outlook items and a 15-point reconstruction of the awareness battery. We define high awareness as the upper quartile of the 360 June participants and dovishness as the most dovish third, keeping ties at the boundary. Two of the four endpoint movers qualify. Case 1735 scored 13/15 on awareness and 0.55 standard deviations above the sample mean in dovishness. Case 2091 scored 11/15 and 1.00 standard deviations above the mean. These are plausible matches for Zaller's two cases. The broader measure captures how someone who supported more defense spending could still be relatively dovish overall. [Scores for all four movers](results/endpoint_scales.csv) · [Scale construction](../iran_contra_model/prepare.R)
+
+Our rules place 46 respondents in the cell, 41 with valid answers and room to move. Including the two maximal moves, the group used 7.0% of its remaining room on average. Without them the other 39 used 2.3%. The pair matters under this reconstruction, too. The book's cell contains 26 respondents and averages 16%, so the boundaries still matter. [Including and excluding the two movers](results/approximate_cell.csv)
+
+```sh
+Rscript claims/iran_contra_model/prepare.R /tmp/pilot_87.rda /tmp/panel-scores.csv /tmp/panel-loadings.csv
+Rscript claims/iran_contra_change/identify_cell.R /tmp/panel-scores.csv
+```
