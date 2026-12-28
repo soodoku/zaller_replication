@@ -4,7 +4,7 @@ How much do people know about politics? How stable are their answers? When leade
 
 | Question | What the evidence shows so far |
 | --- | --- |
-| [How stable are policy responses? Chapters 2, 4, and 5](https://github.com/soodoku/stddev/blob/main/docs/response_stability.md) | The stddev project maintains the original Zaller tables, comparisons across panels, code, and results on response stability. |
+| [How stable are policy responses? Chapters 2, 4, and 5](https://github.com/finite-sample/stddev) | The stddev project compares response stability across ANES and GSS panels. |
 | [Who knew where the parties stood? Chapter 4](knowledge/README.md) | The 1988 survey reproduces the published percentages on jobs and defense at both ends of the knowledge scale. Of the 486 respondents assigned zero correct answers, 265 missed the interview that contained the entire quiz. The gap grows when the comparison is restricted to people who took it. |
 | [What did people say about Iran–Contra? Chapters 7–8](pilot/README.md) | Table 8.3 counts negative remarks per respondent. Its .46 in the most aware Democratic group is compatible with several different fractions of people mentioning the scandal. The underlying counts matter for separating who mentioned it from how much they said. |
 | [What did support for the Vietnam War mean? Chapter 9](survey/README.md) | In four election surveys, support for escalation among white respondents who named a policy fell from 51% in 1964 to 29% in 1970. Counting those who wanted troops to stay while seeking an end to the fighting changes the early trend. In 1964, the survey obtained a policy choice from only 29% of white respondents least interested in public affairs. |
